@@ -7,6 +7,7 @@
 **Fecha:** 2026-11-14
 **Commit revisado:** no había historial Git en la copia recibida; la revisión se
 hizo sobre los archivos originales entregados.
+**Commit de corrección:** `dff088c` (el repositorio local ya está inicializado).
 
 ## 1. Herramientas y criterios
 
