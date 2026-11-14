@@ -7,7 +7,8 @@
 **Fecha:** 2026-11-14
 **Commit revisado:** no había historial Git en la copia recibida; la revisión se
 hizo sobre los archivos originales entregados.
-**Commit de corrección:** `dff088c` (el repositorio local ya está inicializado).
+**Commits locales:** `dff088c` (código y entregables), `f951823` (hash añadido
+a este informe). No había commit anterior a la revisión.
 
 ## 1. Herramientas y criterios
 
@@ -56,7 +57,7 @@ pruebas conforme a `pyproject.toml`, porque `assert` es normal en pytest.
 
 ## 3. Revisión con IA
 
-**Prompt resumido:** revisar, sin editar, inyección SQL, control de acceso,
+**Prompt resumido (registrado en `bitacora_ia.md`):** revisar, sin editar, inyección SQL, control de acceso,
 hash de contraseñas y otros riesgos explotables del módulo y sus pruebas;
 entregar evidencia, líneas, severidad y confianza.
 
@@ -79,3 +80,11 @@ valor mutable por defecto y problemas de estilo/calidad.
 **Claves expuestas:** Ninguna clave real identificada. La constante original se
 marcaba expresamente como ficticia y fue retirada. No se pudo revisar historial
 Git remoto porque no se recibió uno.
+
+## Resultados de validación
+
+- `python -m pytest -p no:cacheprovider -q`: 9 pruebas aprobadas.
+- `python -m ruff check --select E,F,B,S .`: sin hallazgos.
+- `python -m pip_audit -r requirements-dev.txt`: no se encontraron
+  vulnerabilidades conocidas.
+- Diagnósticos Pylance del workspace: ninguno.
