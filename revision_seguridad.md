@@ -7,8 +7,8 @@
 **Fecha:** 2026-11-14
 **Commit revisado:** no había historial Git en la copia recibida; la revisión se
 hizo sobre los archivos originales entregados.
-**Commits locales:** `dff088c` (código y entregables), `f951823` (hash añadido
-a este informe). No había commit anterior a la revisión.
+**Commits locales:** `dff088c` (código y entregables), `f951823` y `27afff6`
+(actualizaciones del informe). No había commit anterior a la revisión.
 
 ## 1. Herramientas y criterios
 
@@ -57,9 +57,10 @@ pruebas conforme a `pyproject.toml`, porque `assert` es normal en pytest.
 
 ## 3. Revisión con IA
 
-**Prompt resumido (registrado en `bitacora_ia.md`):** revisar, sin editar, inyección SQL, control de acceso,
-hash de contraseñas y otros riesgos explotables del módulo y sus pruebas;
-entregar evidencia, líneas, severidad y confianza.
+**Prompt resumido (registrado en `bitacora_ia.md`):** revisar, sin editar,
+inyección SQL, control de acceso, hash de contraseñas y otros riesgos
+explotables del módulo y sus pruebas; entregar evidencia, líneas, severidad y
+confianza.
 
 | Hallazgo de IA | Verificación |
 |---|---|
