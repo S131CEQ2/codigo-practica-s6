@@ -1,0 +1,4 @@
+Ejecución registrada en el entorno de preparación.
+Comando: python -m pytest -q
+Resultado: 27 passed in 0.05s
+Nota: volver a ejecutar localmente antes de presentar.
