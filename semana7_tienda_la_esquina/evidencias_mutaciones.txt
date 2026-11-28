@@ -1,0 +1,4 @@
+Mutación 1: cambiar saldo + valor <= cupo por saldo + valor < cupo. Detectada por el caso de igualdad al cupo.
+Mutación 2: cambiar distancia <= 2 por distancia < 2. Detectada por el caso compra 30000 y distancia 2.
+Mutación 3: cambiar compra >= 30000 por compra > 30000. Detectada por el mismo caso límite.
+Restauración: fiado.py quedó restaurado a la versión correcta.
