@@ -1,4 +1,28 @@
-Mutación 1: cambiar saldo + valor <= cupo por saldo + valor < cupo. Detectada por el caso de igualdad al cupo.
-Mutación 2: cambiar distancia <= 2 por distancia < 2. Detectada por el caso compra 30000 y distancia 2.
-Mutación 3: cambiar compra >= 30000 por compra > 30000. Detectada por el mismo caso límite.
-Restauración: fiado.py quedó restaurado a la versión correcta.
+## Mutación 1: <= por < en puede_fiar
+Mutación detectada: pytest terminó con código 1.
+E       assert False is True
+tests/test_fiado.py:41: AssertionError
+>       assert puede_fiar(saldo, cupo, valor) is esperado
+E       assert False is True
+tests/test_fiado.py:41: AssertionError
+FAILED tests/test_fiado.py::test_puede_fiar_particiones_y_limites[40000-50000-10000-True-L\xedmite: nuevo saldo exactamente igual al cupo] - assert False is True
+FAILED tests/test_fiado.py::test_puede_fiar_particiones_y_limites[49999-50000-1-True-\xdaltimo peso que deja el saldo justo en el cupo] - assert False is True
+2 failed, 3 passed in 0.09s
+
+## Mutación 2: <= por < en frontera de domicilio gratis
+Mutación detectada: pytest terminó con código 1.
+>       assert costo_domicilio(compra, distancia) == esperado
+E       assert 3000 == 0
+tests/test_fiado.py:67: AssertionError
+FAILED tests/test_fiado.py::test_costo_domicilio_tabla_decision_y_limites[30000-2-0-Ambos umbrales alcanzados: domicilio gratis] - assert 3000 == 0
+1 failed, 6 passed in 0.10s
+
+## Mutación 3: >= por > en mínimo de compra
+Mutación detectada: pytest terminó con código 1.
+>       assert costo_domicilio(compra, distancia) == esperado
+E       assert 3000 == 0
+tests/test_fiado.py:67: AssertionError
+FAILED tests/test_fiado.py::test_costo_domicilio_tabla_decision_y_limites[30000-2-0-Ambos umbrales alcanzados: domicilio gratis] - assert 3000 == 0
+1 failed, 6 passed in 0.13s
+
+Restauración final: fiado.py quedó restaurado a la versión correcta.
